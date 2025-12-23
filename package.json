@@ -1,0 +1,39 @@
+{
+  "name": "pat-fan-club",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev:frontend": "vite",
+    "dev:worker": "wrangler dev",
+    "dev": "npm run build:frontend && wrangler dev",
+    "build:frontend": "vite build",
+    "build": "npm run build:frontend",
+    "deploy": "npm run build && wrangler deploy",
+    "preview": "npm run build && wrangler dev"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://local_proxy@127.0.0.1:23925/git/zeke/pat-fan-club"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20251221.0",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.2",
+    "hono": "^4.11.1",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.0",
+    "wrangler": "^4.56.0"
+  },
+  "dependencies": {
+    "@tldraw/sync": "^4.2.1",
+    "@tldraw/sync-core": "^4.2.1",
+    "tldraw": "^4.2.1"
+  }
+}
